@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Personal Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span>K</span>Portfolio
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-btn" id="themeBtn">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section class="home section" id="home">
+    <div class="home-content">
+      <p class="tag">Student Portfolio</p>
+      <h1>Hello, I’m <span>Vince Robes</span></h1>
+      <h2 id="dynamicText">Future Web Developer</h2>
+
+      <p>
+        I create simple, clean, and interactive websites using HTML, CSS,
+        and JavaScript. This portfolio shows my skills, projects, and career interests.
+      </p>
+
+      <div class="home-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <button class="btn secondary-btn" id="introBtn">Click Me</button>
+      </div>
+    </div>
+
+    <div class="home-card">
+      <div class="profile-circle">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <h3>Junior Web Developer</h3>
+      <p>Creative • Responsible • Goal-Oriented</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="section-title">
+      <p>Get to know me</p>
+      <h2>About Me</h2>
+    </div>
+
+    <div class="about-container">
+      <div class="about-box">
+        <h3>Who am I?</h3>
+        <p>
+          I am an Information Technology student who is interested in web development,
+          mobile applications, and game development. I enjoy building websites that are
+          useful, responsive, and easy to use.
+        </p>
+
+        <p id="moreAbout" class="hidden-text">
+          My career goal is to become a skilled full-stack developer. I want to improve
+          my coding skills and create projects that can help people solve real problems.
+        </p>
+
+        <button class="btn primary-btn" id="showMoreBtn">Show More</button>
+      </div>
+
+      <div class="about-stats">
+        <div>
+          <h3>5+</h3>
+          <p>Sample Projects</p>
+        </div>
+
+        <div>
+          <h3>3</h3>
+          <p>Main Skills</p>
+        </div>
+
+        <div>
+          <h3>100%</h3>
+          <p>Willing to Learn</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="section-title">
+      <p>What I can do</p>
+      <h2>My Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML</h3>
+        <p>Creating clean and organized website structure.</p>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-css3-alt"></i>
+        <h3>CSS</h3>
+        <p>Designing responsive layouts, cards, and animations.</p>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+        <p>Adding interactivity, validation, and dynamic content.</p>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-solid fa-users"></i>
+        <h3>Teamwork</h3>
+        <p>Working with others and sharing ideas clearly.</p>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>Creativity</h3>
+        <p>Creating unique ideas for designs and projects.</p>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Time Management</h3>
+        <p>Finishing tasks properly and on time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="section-title">
+      <p>My works</p>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-gamepad"></i>
+        </div>
+        <h3>End of the Road</h3>
+        <p>
+          A 2D pixel platformer game concept with challenging levels,
+          lives, checkpoints, and creative obstacles.
+        </p>
+        <a href="#">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-cloud-rain"></i>
+        </div>
+        <h3>BahaLert</h3>
+        <p>
+          A flood alert concept designed to help communities prepare
+          and reduce flood-related risks.
+        </p>
+        <a href="#">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-wallet"></i>
+        </div>
+        <h3>Savings Tracker</h3>
+        <p>
+          A simple web app idea that helps users track goals and calculate
+          how much they need to save.
+        </p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="section-title">
+      <p>Let’s connect</p>
+      <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Send me a message</h3>
+        <p>
+          Feel free to contact me for school projects, collaborations,
+          or portfolio feedback.
+        </p>
+
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>student.email@example.com</span>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Philippines</span>
+        </div>
+      </div>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" />
+        <input type="email" id="email" placeholder="Your Email" />
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button type="submit" class="btn primary-btn">Send Message</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Vince Robes. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
